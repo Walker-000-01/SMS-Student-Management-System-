@@ -1,0 +1,96 @@
+.upload-container {
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    margin-top: 25px;
+    border: 1px solid #f0f0f0;
+    text-align: center;
+    max-width: 600px; 
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.upload-container h3 { font-size: 16px; color: #555; letter-spacing: 1px; }
+.upload-subtitle { font-size: 12px; color: #999; margin-bottom: 25px; }
+
+.drop-zone {
+    border: 2px dashed #e0e7ff;
+    border-radius: 15px;
+    padding: 40px;
+    background: #fafbff;
+    margin-bottom: 30px;
+}
+
+.drop-icon { font-size: 40px; margin-bottom: 10px; opacity: 0.6; }
+.drop-zone p { font-size: 14px; color: #666; margin: 5px 0; }
+.drop-zone span { font-size: 12px; color: #aaa; display: block; margin: 10px 0; }
+
+.btn-browse {
+    background: #5c7cfa;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(92, 124, 250, 0.3);
+}
+
+.file-list { text-align: left; }
+.list-title { font-size: 13px; color: #aaa; margin-bottom: 15px; }
+
+.file-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    border: 1px solid #f8f9fa;
+}
+
+.file-icon {
+    width: 40px;
+    height: 45px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    font-weight: bold;
+    color: white;
+}
+
+.file-icon.pdf { background: #748ffc; }
+.file-icon.txt { background: #63e6be; }
+
+.file-details { flex: 1; }
+.file-info-row { display: flex; justify-content: space-between; margin-bottom: 8px; }
+.file-name { font-size: 13px; color: #444; font-weight: 500; }
+.file-percent, .file-size { font-size: 12px; color: #999; }
+
+.progress-bar {
+    height: 4px;
+    background: #f1f3f5;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #5c7cfa;
+    border-radius: 10px;
+    transition: width 0.3s;
+}
+
+.file-action {
+    background: none;
+    border: none;
+    color: #ccc;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.success-check { color: #40c057; font-size: 14px; }

@@ -1,0 +1,94 @@
+/* --- SCHEDULE TABLE ONLY --- */
+
+/* 1. Ang main container ng schedule */
+.schedule-container {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    margin: 20px 0;
+}
+
+/* 2. Ang title (CLASS SCHEDULE) */
+.schedule-container h2 {
+    color: #1e2a38;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-left: 5px solid #1e2a38;
+    padding-left: 15px;
+}
+
+/* 3. Wrapper para maging scrollable ang table sa mobile */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+/* 4. Ang mismong Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1000px; /* Pinipigilan nito na mag-overlap ang mga columns */
+    background: #fff;
+}
+
+/* 5. Header ng Table */
+thead {
+    background-color: #f8fafc;
+}
+
+th {
+    padding: 15px;
+    text-align: left;
+    font-size: 11px;
+    color: #64748b;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+/* 6. Body ng Table */
+td {
+    padding: 15px;
+    font-size: 13.5px;
+    color: #334155;
+    border-bottom: 1px solid #f1f5f9;
+    white-space: nowrap; /* Pinipigilan ang pag-wrap ng text */
+}
+
+/* 7. Hover Effect */
+tbody tr:hover {
+    background-color: #f8fafc;
+    transition: background 0.2s ease;
+}
+
+/* 8. Pampakinis sa Column Data */
+td:first-child { 
+    font-weight: 600; 
+    color: #1e2a38; 
+} /* CODE */
+
+td:nth-child(2) { 
+    font-weight: 500;
+    color: #1e2a38;
+    min-width: 250px; /* Subject Title space */
+}
+
+td:nth-child(5), td:nth-child(6) { 
+    font-weight: 600; 
+    color: #2563eb; 
+} /* DAY at TIME */
+
+/* Empty message style */
+td[colspan='8'] {
+    text-align: center;
+    padding: 50px;
+    color: #94a3b8;
+    font-style: italic;
+}

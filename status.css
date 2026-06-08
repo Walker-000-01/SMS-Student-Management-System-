@@ -1,0 +1,68 @@
+
+.status-container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+
+.arrow-steps {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 30px;
+    overflow: hidden; 
+}
+
+
+.arrow-steps .step {
+    font-size: 13px;
+    font-weight: 600;
+    color: #64748b;
+    padding: 15px 20px 15px 35px;
+    background: #f1f5f9;
+    position: relative;
+    flex: 1;
+    text-align: center;
+    
+    clip-path: polygon(95% 0%, 100% 50%, 95% 100%, 0% 100%, 5% 50%, 0% 0%);
+    margin-right: -15px; 
+}
+
+
+.arrow-steps .step:first-child {
+    clip-path: polygon(95% 0%, 100% 50%, 95% 100%, 0% 100%, 0% 0%);
+    padding-left: 20px;
+}
+
+
+.arrow-steps .step:last-child {
+    clip-path: polygon(100% 0%, 100% 100%, 0% 100%, 5% 50%, 0% 0%);
+    margin-right: 0;
+}
+
+
+.arrow-steps .step.done {
+    background-color: #10b981;
+    color: white;
+}
+
+
+.arrow-steps .step.active {
+    background-color: #1e293b;
+    color: white;
+}
+
+
+.status-info-box {
+    margin-top: 20px;
+    text-align: center;
+    padding: 15px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    color: #475569;
+    font-size: 14px;
+}
+
